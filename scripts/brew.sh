@@ -25,9 +25,7 @@ base_packages=(
 development_packages=(
   actionlint
   clang-format
-  claude-code
   cmake
-  codex
   devcontainer
   direnv
   eslint_d
@@ -38,7 +36,6 @@ development_packages=(
   herdr
   lazygit
   neovim
-  opencode
   pnpm
   prettier
   prettierd
@@ -68,7 +65,6 @@ utility_packages=(
   aria2
   autojump
   bat
-  blackhole-2ch
   chafa
   ctags
   ctx7
@@ -108,12 +104,21 @@ virtualization_packages=(
 )
 
 macos_packages=(
+  blackhole-2ch
   mole
   reattach-to-user-namespace
 )
 
 linux_packages=(
   nerdctl
+)
+
+agent_packages=(
+  antigravity-cli
+  claude-code
+  codex
+  kimi-code
+  opencode
 )
 
 gui_packages=(
@@ -170,6 +175,10 @@ main() {
 
   if confirm "Install virtualization tools?"; then
     install_packages "${virtualization_packages[@]}"
+  fi
+
+  if confirm "Install AI coding agents?"; then
+    install_packages "${agent_packages[@]}"
   fi
 
   if is_macos && confirm "Install GUI applications?"; then
