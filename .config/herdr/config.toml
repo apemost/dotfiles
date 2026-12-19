@@ -174,7 +174,7 @@ height = "80%"
 
 [ui]
 # Sidebar width (auto-scaled based on workspace names, this sets the default)
-sidebar_width = 18
+sidebar_width = 24
 
 # Minimum sidebar width when expanded (columns)
 sidebar_min_width = 18
