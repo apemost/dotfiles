@@ -131,6 +131,7 @@ font_packages=(
   font-maple-mono
   font-maple-mono-nf
   font-maple-mono-nf-cn
+  font-xiaolai
 )
 
 # Prompt for confirmation. Returns success (0) only when the user answers
